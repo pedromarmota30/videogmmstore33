@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b16cff"/>
+      <stop offset="100%" stop-color="#5f2ecf"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="#120f1d"/>
+  <rect x="24" y="24" width="352" height="352" rx="24" fill="url(#b)" opacity="0.92"/>
+  <path d="M94 290c20-70 64-116 132-138 10 28 25 54 44 78 13 16 27 30 42 42-60 26-133 34-218 18Z" fill="#140c24" opacity="0.48"/>
+  <text x="42" y="84" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">KINGDOMS REBORN</text>
+  <text x="42" y="118" fill="#f4e7ff" font-family="Segoe UI, Arial, sans-serif" font-size="16">Fantasy RPG</text>
+</svg>
